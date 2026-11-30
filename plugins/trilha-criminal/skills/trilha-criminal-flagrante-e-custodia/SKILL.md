@@ -20,7 +20,7 @@ Fica fora do escopo a preventiva decretada ou mantida depois da custódia, que p
 - Sempre que for mencionar, citar, transcrever ou analisar artigo de lei brasileira ou da Constituição, aplique a rotina de [Conferência legislativa](references/conferencia-legislativa.md), inclusive quanto à redação aplicável na data do fato e ao registro da data de conferência.
 - Legislação e jurisprudência são pesquisadas nesta execução, no STF, no STJ e no tribunal do caso, e toda entrega que as cite vem acompanhada do arquivo descrito em [Registro de fontes](references/registro-de-fontes.md), com o link de cada fonte e o estado de conferência. Julgado não conferido em fonte oficial não sustenta afirmação no texto destinado ao juízo.
 - Jurisprudência é pesquisada e conferida na própria execução, em fonte oficial, sem catálogo fixo de precedentes. Sem pesquisa possível no tempo disponível, a entrega diz que o fundamento jurisprudencial está pendente de verificação.
-- Não faça protocolo, contato com autoridades, familiares ou testemunhas, nem envio de documentos a serviços externos sem instrução específica. Use pesquisa pública com termos abstratos, sem dados do cliente.
+- Nunca faça protocolo nem outro ato em sistema judicial (ver núcleo comum). Sem instrução específica, não faça contato com autoridades, familiares ou testemunhas, nem envio de documentos a serviços externos. Use pesquisa pública com termos abstratos, sem dados do cliente.
 - Escreva em português brasileiro técnico, direto e natural, sem travessão, retórica, clichês, negrito excessivo ou as demais marcas de texto automático do núcleo comum.
 
 ## Referências

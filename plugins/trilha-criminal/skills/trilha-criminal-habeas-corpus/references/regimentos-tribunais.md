@@ -26,7 +26,7 @@ No texto-base, o art. 24 trata de prevenção e os arts. 121 a 124 de agravo int
 
 Na consolidação lida em 16/11/2026 pelo portal do TJAM, o art. 24 prevê que o protocolo de recurso torna o relator prevento para recursos subsequentes no mesmo processo ou em processo conexo; o § 1º estende a regra aos incidentes posteriores originados do recurso ou da ação principal; o § 2º a aplica ainda que o recurso ou a ação de competência originária tenha sido inadmitido, julgado prejudicado ou extinto. Os arts. 81 a 83 tratam do HC: distribuição com preferência; o relator indefere a inicial, decide a liminar, "poderá" requisitar informações em até 5 dias e dá vista ao MP por 5 dias; julgamento na primeira sessão após a instrução. É retrato datado dessa leitura: confira o texto vigente a cada execução antes de citar.
 
-Para levantar a prevenção, abra a árvore processual do processo de origem no Projudi e confira, em cada HC ou recurso, relator, órgão, data de distribuição e a aba de partes. Cite na peça o art. 24 e os feitos que fixam a prevenção.
+Para levantar a prevenção, abra a árvore processual do processo de origem no Projudi e confira, em cada HC ou recurso, relator, órgão, data de distribuição e a aba de partes. A consulta é só leitura: não abra intimação pendente nem pratique ato no sistema. Cite na peça o art. 24 e os feitos que fixam a prevenção.
 
 Cabimento e prazo de impugnação contra indeferimento de liminar em HC exigem verificação específica da disciplina e jurisprudência locais; a pesquisa de formação não resolveu universalmente essa questão. Não converta essa lacuna em afirmação positiva ou negativa de cabimento.
 

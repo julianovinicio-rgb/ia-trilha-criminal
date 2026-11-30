@@ -27,7 +27,7 @@ Use [Cabimento e prazos](references/cabimento-e-prazos.md) para esta etapa.
 - Legislação e jurisprudência são pesquisadas nesta execução, no STF, no STJ e no tribunal do caso, e toda entrega que as cite vem acompanhada do arquivo descrito em [Registro de fontes](references/registro-de-fontes.md), com o link de cada fonte e o estado de conferência. Julgado não conferido em fonte oficial não sustenta afirmação no texto destinado ao juízo.
 - Não aplique regras do processo civil aos recursos criminais por hábito, nem afaste o CPC onde ele incide. Para cada regra, indique a fonte que a torna aplicável.
 - Não transporte número de processo, nome de parte, de advogado ou de ministro de casos anteriores. Precedente entra na peça somente depois de pesquisado, lido no inteiro teor ou no registro oficial disponível e comparado com o caso.
-- Não faça protocolo, peticionamento, envio a terceiros ou alteração de documentos. Use pesquisa pública com termos abstratos, sem dados do cliente.
+- Não faça protocolo, peticionamento, envio a terceiros ou alteração de documentos, nem dê ciência de intimação ou decisão. Use pesquisa pública com termos abstratos, sem dados do cliente.
 - Escreva em português brasileiro técnico, direto e natural, sem travessão, retórica, clichês, negrito excessivo ou as demais marcas de texto automático do núcleo comum.
 
 ## Pontos de atenção permanentes

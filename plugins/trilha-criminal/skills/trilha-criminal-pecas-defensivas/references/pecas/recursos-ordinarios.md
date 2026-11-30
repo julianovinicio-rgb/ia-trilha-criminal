@@ -21,7 +21,7 @@ Para cada capítulo, articule: fundamento recorrido, fonte que permite examiná-
 
 Hierarquize absolvição, desclassificação, correção da pena ou invalidação conforme as teses sustentadas. Explique a dependência entre pedidos e as premissas apenas hipotéticas dos subsidiários. Examine riscos de agravamento, limites da devolução e consequências práticas da invalidação sem anunciar garantias que dependam do cenário recursal.
 
-Confira se cada pedido corresponde a capítulo argumentativo e se a decisão pretendida pode ser proferida pela instância destinatária. Providências de protocolo ou comunicação externa exigem autorização própria.
+Confira se cada pedido corresponde a capítulo argumentativo e se a decisão pretendida pode ser proferida pela instância destinatária. Protocolo e demais atos em sistema judicial são sempre do advogado; comunicação externa exige autorização própria.
 
 ## Fontes de consulta
 

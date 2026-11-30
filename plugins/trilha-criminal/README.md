@@ -1,6 +1,6 @@
 # IA Trilha Criminal
 
-Versão 0.13.0, distribuída aos alunos da Trilha Criminal.
+Versão 0.14.0, distribuída aos alunos da Trilha Criminal.
 
 O plugin reúne nove habilidades independentes. Use a função correspondente ao pedido, sem impor uma sequência obrigatória ou iniciar atividades não solicitadas.
 
@@ -75,6 +75,8 @@ Todas as habilidades têm o arquivo `references/registro-de-fontes.md`, com cont
 
 Todas as habilidades têm o arquivo `references/nucleo-comum.md`, com conteúdo idêntico: autorização e sigilo, limites de afirmação, separação entre peça e nota ao advogado, estados de entrega, linguagem e marcas de texto automático a evitar. Regra mais específica de cada habilidade prevalece sobre ele.
 
+Uma seção do núcleo não admite exceção, nem por pedido do usuário: atos em sistemas judiciais. A IA consulta e baixa (capa, movimentações, documentos juntados, exportação dos autos), mas nunca dá ciência, abre intimação pendente, marca prazo como cumprido, peticiona, protocola, junta documento ou se habilita. Esses atos abrem ou encerram prazo e são sempre do advogado responsável pelo caso.
+
 ## Localização de documentos
 
 Todas as habilidades têm também o arquivo `references/localizacao-de-documentos.md`, com conteúdo idêntico. Ele define como indicar documentos, trechos e mídias dos autos: na peça, apenas o identificador do sistema de origem (movimento no Projudi, ID no PJe, evento no eproc, folha no e-SAJ e em autos físicos); em relatórios e notas ao advogado, o identificador e, quando útil, a página do arquivo rotulada como tal. A preferência expressa do usuário prevalece.
@@ -117,3 +119,4 @@ Autoria: Juliano Negreiros. Uso e distribuição sujeitos à autorização do ti
 - **0.11.0:** registro de fontes em todas as habilidades: pesquisa de legislação e de jurisprudência em toda execução, no STF, no STJ e no tribunal do caso, e arquivo separado com o link, o que foi lido e o estado de conferência de cada fonte; dois endereços do STF que deixaram de abrir foram retirados.
 - **0.12.0:** arquivos de continuidade do caso em todas as habilidades: diretrizes do caso, uma por cliente, e índice dos autos, um por processo, lidos antes dos autos quando a pasta do caso está acessível; o Estudo de Caso os cria e atualiza, com a conclusão registrada como proposta até o advogado decidir.
 - **0.13.0:** nova habilidade Transcrição, que transcreve gravações no próprio computador do usuário, sem enviar a mídia a nenhum serviço, com minutagem em cada trecho e marcação dos trechos a conferir primeiro.
+- **0.14.0:** atos em sistemas judiciais: a IA nunca dá ciência, cumpre intimação, protocola, junta documento ou se habilita, nem com pedido do usuário; consultar e baixar continuam permitidos.

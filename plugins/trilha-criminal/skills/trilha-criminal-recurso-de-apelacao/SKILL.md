@@ -11,7 +11,7 @@ Transforme o exame da sentença e das fontes em uma impugnação defensiva concr
 
 ## Delimitar o trabalho
 
-Antes de qualquer análise, localize a intimação para as razões e calcule o termo final do prazo. Se o prazo vencer no mesmo dia ou em data próxima, avise o advogado imediatamente e apresente as rotas possíveis: correções mínimas na minuta existente para protocolo imediato ou revisão completa, com o risco de cada uma. Continue o trabalho enquanto ele decide.
+Antes de qualquer análise, localize a intimação para as razões nos documentos recebidos ou nos autos já juntados e calcule o termo final do prazo. Nunca abra intimação pendente no sistema para isso: se ela não estiver lida, peça a data ao advogado. Se o prazo vencer no mesmo dia ou em data próxima, avise o advogado imediatamente e apresente as rotas possíveis: correções mínimas na minuta existente para protocolo imediato ou revisão completa, com o risco de cada uma. Continue o trabalho enquanto ele decide.
 
 Identifique o que foi pedido: estratégia, interposição, razões integrais, capítulo, revisão textual, revisão jurídica ou conferência de arquivo. Entregue apenas esse escopo; se o usuário pediu aprovação prévia da estrutura, não redija a peça. Se já autorizou a redação, não imponha nova aprovação intermediária.
 
@@ -72,7 +72,7 @@ Use a matriz apenas se facilitar o trabalho; não a inclua automaticamente na pe
 - Transcrição revisada ou organizada não substitui o áudio ou vídeo para citação literal; sem conferência no original, informe a pendência ao advogado.
 - Preserve nomes, números, datas, valores, dados processuais e citações literais; divergências devem ser conferidas, não corrigidas por adivinhação.
 - Em revisão textual, preserve conteúdo, estratégia, teses e pedidos. Se houver problema jurídico fora do escopo, aponte-o separadamente.
-- Não transforme preparação do recurso em protocolo, publicação ou envio a terceiros. Documentos sigilosos não devem ser enviados a serviços externos sem autorização específica.
+- Não transforme preparação do recurso em protocolo, publicação ou envio a terceiros. Protocolo e ciência são sempre do advogado. Documentos sigilosos não devem ser enviados a serviços externos sem autorização específica.
 
 ## Entrega
 

@@ -34,4 +34,4 @@ A minuta integral sai também em Word, conforme [Peça em Word](peca-em-word.md)
 
 Confira abertura, conteúdo e, quando houver geração com formatação, apresentação no nível efetivamente verificado. Forneça link funcional. Diferencie inspeção estrutural de inspeção visual.
 
-Em nova rodada, releia somente o necessário à alteração e seus efeitos. Corrija a versão vigente, preserve coerência entre capítulos e pedidos e declare mudança material da linha quando houver. A existência desta skill não autoriza publicar, protocolar, distribuir documentos do cliente ou contatar terceiros.
+Em nova rodada, releia somente o necessário à alteração e seus efeitos. Corrija a versão vigente, preserve coerência entre capítulos e pedidos e declare mudança material da linha quando houver. A existência desta skill não autoriza publicar, distribuir documentos do cliente ou contatar terceiros, e protocolo é sempre do advogado.

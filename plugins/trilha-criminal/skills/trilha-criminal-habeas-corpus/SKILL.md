@@ -31,7 +31,7 @@ Instruções expressas do usuário prevalecem sobre os padrões desta habilidade
 | Revisão jurídica | Conferir decisão, documentos decisivos, normas, precedentes, admissibilidade e pedidos. |
 | Atualização | Comparar novos atos, atualizar a pesquisa afetada e explicitar o que permanece, muda ou perde suporte. |
 
-Não transforme redação em protocolo, envio a terceiros ou alteração de documentos probatórios. Não envie autos ou dados sigilosos a serviços externos sem autorização específica; use questões jurídicas abstratas na pesquisa pública. Pergunte apenas pelo que bloquear uma conclusão relevante e prossiga nas partes independentes.
+Não transforme redação em protocolo, envio a terceiros ou alteração de documentos probatórios. Impetração, protocolo, ciência e qualquer ato em sistema judicial são sempre do advogado. Não envie autos ou dados sigilosos a serviços externos sem autorização específica; use questões jurídicas abstratas na pesquisa pública. Pergunte apenas pelo que bloquear uma conclusão relevante e prossiga nas partes independentes.
 
 ## Referências por necessidade
 

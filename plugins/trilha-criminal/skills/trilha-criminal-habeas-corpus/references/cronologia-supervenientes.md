@@ -47,7 +47,7 @@ Antes de declarar perda de objeto por soltura ou mudança de título, confira se
 
 Quando a minuta tiver sido elaborada dias ou semanas antes e não houver comprovante de protocolo, antes de revisar:
 
-1. Confirme no sistema do tribunal se a impetração foi feita, por busca no 2º grau pelo nome do paciente e pela árvore processual do processo de origem. Sem acesso ao sistema, peça a confirmação ao advogado e registre a pendência: versão salva no projeto não prova protocolo, e a falta de comprovante não prova que ele não ocorreu.
+1. Confirme no sistema do tribunal se a impetração foi feita, por busca no 2º grau pelo nome do paciente e pela árvore processual do processo de origem. Sem acesso ao sistema, peça a confirmação ao advogado e registre a pendência: versão salva no projeto não prova protocolo, e a falta de comprovante não prova que ele não ocorreu. A consulta é só leitura: não abra intimação pendente nem pratique ato no sistema.
 2. Levante todos os atos posteriores à data da minuta no processo de origem e nos recursos pendentes: razões protocoladas, despachos do relator, remessas ao MP, publicações.
 3. Leia o inteiro teor de cada despacho do relator do recurso pendente, porque ele pode ter decidido ou deixado de decidir pedido idêntico ao do HC.
 4. Atualize cabimento, perigo da demora e pedidos conforme esses atos, e date a peça com a data da revisão.
