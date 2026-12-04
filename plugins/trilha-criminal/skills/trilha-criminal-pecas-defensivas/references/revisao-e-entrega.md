@@ -10,7 +10,7 @@ Revise proporcionalmente ao trabalho autorizado. Uma correção de linguagem nã
 
 **Estratégica.** Teste a linha escolhida contra o elemento contrário mais forte e os fundamentos autônomos da decisão. Examine compatibilidade entre teses, efeito de concessões, utilidade de diligências, consequência útil e suficiência do conjunto remanescente. Responda à objeção com as fontes disponíveis; se ela não puder ser superada, ajuste o alcance e informe o risco ao advogado.
 
-**Textual.** Confira sequência, precisão, títulos, parágrafos, repetições, pedidos e referências cruzadas. Retire retórica sem função. Mantenha firmeza nas conclusões demonstradas. Quadros e imagens devem ter fonte, leitura possível e correspondência com o texto.
+**Textual.** Confira sequência, precisão, títulos, parágrafos, repetições, pedidos e referências cruzadas. Confira endereçamento à instituição ou ao órgão, fórmula de abertura e espaços entre os blocos conforme [Peça em Word](peca-em-word.md), e referências aos autos pela numeração do sistema, nunca pela página do PDF. Retire retórica sem função. Mantenha firmeza nas conclusões demonstradas. Quadros e imagens devem ter fonte, leitura possível e correspondência com o texto.
 
 Se outra pessoa ou agente tiver feito revisão independente, descreva o escopo efetivo. Uma segunda leitura pelo mesmo modelo é revisão adicional, não auditoria externa.
 

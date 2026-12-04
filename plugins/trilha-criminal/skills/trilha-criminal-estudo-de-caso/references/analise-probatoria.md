@@ -12,7 +12,7 @@ Leia ao reconstruir a imputação e antes de concluir sobre mérito, participaç
 4. Associe cada elemento ao acusado e ao fato a que se refere. Registre o fundamento de eventual atribuição a mais de uma pessoa; proximidade, relação pessoal ou presença não dispensam esse exame.
 5. Inclua elementos favoráveis e desfavoráveis. Não descarte informação por contrariar a hipótese inicial.
 
-Use identificadores internos simples para facilitar remissões, distinguindo-os de IDs processuais. Nunca crie movimento, folha ou minutagem para completar uma referência. Identifique páginas do PDF e folhas internas separadamente quando ambas existirem.
+Use identificadores internos simples para facilitar remissões, distinguindo-os de IDs processuais. Nunca crie movimento, folha ou minutagem para completar uma referência. Localize cada elemento pela numeração do sistema (mov., ID, fls. ou pág., conforme o sistema), nunca pela página do PDF; se a numeração não aparecer no arquivo, registre que falta, sem estimar, conforme [Localização de documentos](localizacao-de-documentos.md).
 
 ## 2. Classificar conteúdo e origem
 

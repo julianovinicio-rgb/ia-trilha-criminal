@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "trilha-criminal",
   "displayName": "IA Trilha Criminal",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "description": "Estudo de casos criminais, flagrante e custódia, peças defensivas, preparação de audiência, apelação, habeas corpus, recursos no STJ e no STF, cálculos penais com fontes rastreáveis e transcrição de gravações no próprio computador.",
   "author": {
     "name": "Juliano Negreiros"

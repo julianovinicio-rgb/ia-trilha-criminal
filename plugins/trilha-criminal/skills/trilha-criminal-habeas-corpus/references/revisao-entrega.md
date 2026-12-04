@@ -39,6 +39,7 @@ Checklist obrigatório antes da entrega:
 - [ ] Os pedidos subsidiários são executáveis na prática? Teste o cenário: concedido o subsidiário, a restrição remanescente esvazia o resultado? (Exemplo: revogar a proibição de sair da comarca, mas manter comparecimento na comarca de origem.)
 - [ ] O pedido de mérito confirma a liminar? Há pedido de comunicação imediata ao juízo de origem?
 - [ ] Toda transcrição tem a referência de origem e o "Doc." correspondente?
+- [ ] O endereçamento é ao tribunal ou ao relator, sem "Excelentíssimo", "Egrégio" ou "Colenda"? O parágrafo dos impetrantes traz "com escritório profissional descrito no rodapé, local onde recebem intimações" (ou o endereço, se não houver timbrado)? Os espaços e as referências seguem [Peça em Word](peca-em-word.md)?
 
 ## O que entregar
 

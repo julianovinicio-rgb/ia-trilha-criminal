@@ -2,11 +2,11 @@
 
 ## Estrutura de referência
 
-1. Endereçamento.
+1. Endereçamento ao tribunal, nunca à pessoa do julgador e sem "Excelentíssimo", "Egrégio" ou "Colenda": "AO TRIBUNAL DE JUSTIÇA DO ESTADO DE [UF]", "AO SUPERIOR TRIBUNAL DE JUSTIÇA" ou "AO SUPREMO TRIBUNAL FEDERAL". Petição posterior em HC já distribuído vai ao relator ("AO DESEMBARGADOR RELATOR DO HABEAS CORPUS Nº [número]"), conforme [Peça em Word](peca-em-word.md).
 2. Cabeçalho de identificação: paciente com a situação de liberdade entre parênteses (preso; em liberdade, sujeito a cautelares diversas; solto com mandado pendente), autoridade coatora, processo de origem, processo em que a medida foi imposta (se diverso), prevenção pretendida e HCs ou recursos relacionados no mesmo tribunal.
 3. Preâmbulo em três blocos, nesta ordem fixa, antes do tópico 1. É o esqueleto obrigatório de todo HC:
 
-   a) **Impetrantes e fundamento.** Parágrafo próprio, com os nomes dos impetrantes em negrito: "**[NOME DO ADVOGADO]**, advogado inscrito na OAB/[UF] sob o nº [número], e **[NOME DO ADVOGADO]**, advogado inscrito na OAB/[UF] sob o nº [número], com escritório profissional indicado no rodapé, onde recebem intimações, vêm, respeitosamente, com fundamento no art. 5º, LXVIII, da Constituição Federal e nos arts. 647 e seguintes do Código de Processo Penal, impetrar". O parágrafo termina em "impetrar". Ajuste número e gênero ao caso. Nome e inscrição vêm do usuário ou da procuração; se faltarem, use `[CONFIRMAR: ...]`. Mantenha "indicado no rodapé" quando a peça for para papel timbrado com endereço; sem timbrado, escreva no parágrafo o endereço profissional informado.
+   a) **Impetrantes e fundamento.** Parágrafo próprio, com os nomes dos impetrantes em negrito: "**[NOME DO ADVOGADO]**, advogado inscrito na OAB/[UF] sob o nº [número], e **[NOME DO ADVOGADO]**, advogado inscrito na OAB/[UF] sob o nº [número], com escritório profissional descrito no rodapé, local onde recebem intimações, vêm, respeitosamente, com fundamento no art. 5º, LXVIII, da Constituição Federal e nos arts. 647 e seguintes do Código de Processo Penal, impetrar". O parágrafo termina em "impetrar". Ajuste número e gênero ao caso. Nome e inscrição vêm do usuário ou da procuração; se faltarem, use `[CONFIRMAR: ...]`. Mantenha "descrito no rodapé" quando a peça for para papel timbrado com endereço; sem timbrado, escreva "com escritório profissional na [endereço], local onde recebem intimações", com o endereço profissional informado.
 
    b) **Título centralizado.** "HABEAS CORPUS COM PEDIDO LIMINAR", ou "HABEAS CORPUS" se não houver liminar.
 

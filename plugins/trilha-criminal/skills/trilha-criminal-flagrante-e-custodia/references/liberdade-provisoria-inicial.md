@@ -4,7 +4,7 @@ Use para a minuta de relaxamento ou de liberdade provisória dirigida ao juízo 
 
 ## Estrutura
 
-1. **Endereçamento e identificação:** juízo, cliente, número do auto ou do procedimento, data e hora da prisão registradas.
+1. **Endereçamento e identificação:** endereçamento ao juízo, nunca à pessoa do juiz ("AO JUÍZO DA [VARA] DA COMARCA DE [COMARCA]"), abertura e espaços conforme [Peça em Word](peca-em-word.md); cliente, número do auto ou do procedimento, data e hora da prisão registradas.
 2. **Síntese:** em um parágrafo, a imputação provisória e o pedido principal.
 3. **Relaxamento, quando houver vício:** fato do auto, peça e horário que o demonstram, norma conferida e consequência. Se não houver vício sustentado, omita o capítulo.
 4. **Ausência dos requisitos da preventiva:** confronto dos requisitos do art. 312 do CPP com os fatos efetivamente registrados no auto, um requisito por vez, e verificação das hipóteses do art. 313.

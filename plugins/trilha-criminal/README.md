@@ -1,6 +1,6 @@
 # IA Trilha Criminal
 
-Versão 0.14.0, distribuída aos alunos da Trilha Criminal.
+Versão 0.15.0, distribuída aos alunos da Trilha Criminal.
 
 O plugin reúne nove habilidades independentes. Use a função correspondente ao pedido, sem impor uma sequência obrigatória ou iniciar atividades não solicitadas.
 
@@ -49,7 +49,9 @@ A execução do script depende de a conversa permitir execução de código. Sem
 
 As habilidades que redigem petição (Peças Defensivas, Habeas Corpus, Recurso de Apelação, Recursos nos Tribunais Superiores e Flagrante e Custódia) têm o arquivo `scripts/peca_word.py`, idêntico nas cinco, e a referência `references/peca-em-word.md`. A minuta integral sai também em Word no padrão neutro da Trilha: A4, Times New Roman, corpo em 12 pt justificado, entrelinhas 1,15, citações em 11 pt com recuo de 4 cm, tópicos numerados em negrito, número de página e todo o texto em preto, sem timbrado. Quem tiver timbrado ou modelo próprio em Word pode enviá-lo, e o script o usa como base.
 
-O mesmo script audita o Word gerado ou recebido: forma (fonte, cor, página, parágrafos vazios) e marcas de texto automático fora das citações, como travessão, muletas de transição e ênfase artificial. A lista dessas marcas está no núcleo comum. Gerar o Word exige execução de código e a biblioteca `python-docx`; sem elas, a minuta vem no chat com o aviso.
+Toda petição é endereçada à instituição ou ao órgão ("AO JUÍZO DA 2ª VARA CRIMINAL DA COMARCA DE ...", "AO TRIBUNAL DE JUSTIÇA DO ESTADO DE ..."), nunca à pessoa do julgador, abre com fórmula fixa ("já qualificado nos autos da ... em epígrafe, por intermédio de seu advogado infra-assinado, com escritório profissional descrito no rodapé, local onde recebe intimações, vem, respeitosamente, perante Vossa Excelência, ...") e tem espaços fixos entre endereçamento, dados do processo, qualificação e tópicos, aplicados pelos estilos. A referência aos autos é sempre pela numeração do sistema (mov., ID, fls. ou pág.), nunca pela página do PDF.
+
+O mesmo script audita o Word gerado ou recebido: forma (fonte, cor, página, parágrafos vazios, endereçamento à pessoa) e marcas de texto automático fora das citações, como travessão, muletas de transição e ênfase artificial. A lista dessas marcas está no núcleo comum. Gerar o Word exige execução de código e a biblioteca `python-docx`; sem elas, a minuta vem no chat com o aviso.
 
 ## Transcrição
 
@@ -120,3 +122,4 @@ Autoria: Juliano Negreiros. Uso e distribuição sujeitos à autorização do ti
 - **0.12.0:** arquivos de continuidade do caso em todas as habilidades: diretrizes do caso, uma por cliente, e índice dos autos, um por processo, lidos antes dos autos quando a pasta do caso está acessível; o Estudo de Caso os cria e atualiza, com a conclusão registrada como proposta até o advogado decidir.
 - **0.13.0:** nova habilidade Transcrição, que transcreve gravações no próprio computador do usuário, sem enviar a mídia a nenhum serviço, com minutagem em cada trecho e marcação dos trechos a conferir primeiro.
 - **0.14.0:** atos em sistemas judiciais: a IA nunca dá ciência, cumpre intimação, protocola, junta documento ou se habilita, nem com pedido do usuário; consultar e baixar continuam permitidos.
+- **0.15.0:** regras gerais de petição: endereçamento à instituição ou ao órgão, sem "Excelentíssimo"; fórmula de abertura fixa; espaços entre os blocos pelos estilos; referência aos autos só pela numeração do sistema, nunca pela página do PDF.

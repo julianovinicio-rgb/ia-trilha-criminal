@@ -12,7 +12,7 @@
       "displayName": "IA Trilha Criminal",
       "source": "./plugins/trilha-criminal",
       "description": "Estudo de casos criminais, flagrante e custódia, peças defensivas, preparação de audiência, apelação, habeas corpus, recursos no STJ e no STF e cálculos penais com fontes rastreáveis, com a minuta da petição também em Word e um arquivo de fontes para o advogado conferir cada artigo e cada julgado. Inclui a transcrição de gravações de audiência no próprio computador, sem enviar a mídia a nenhum serviço.",
-      "version": "0.14.0",
+      "version": "0.15.0",
       "author": {
         "name": "Juliano Negreiros"
       },

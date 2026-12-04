@@ -2,6 +2,39 @@
 
 As versões anteriores à 0.4.1 estão resumidas no histórico do [README](README.md).
 
+## 0.15.0
+
+Regras gerais de petição aprovadas pelo Juliano em 04/12/2026: endereçamento, fórmula de abertura, espaços entre os blocos e referência aos autos. Valem para todas as petições, em qualquer área.
+
+### Peça em Word (Peças Defensivas, Habeas Corpus, Recurso de Apelação, Recursos aos Tribunais Superiores, Flagrante e Custódia)
+
+- `peca-em-word.md`: nova seção "Endereçamento, abertura e espaços". Endereçamento sempre à instituição ou ao órgão, sem "Excelentíssimo", "Egrégio" ou "Colenda"; tabela por situação (primeiro grau, peça originária no tribunal, processo com relator, REsp/RE e agravo, apelação), com a base legal do CPC (arts. 319, I, 1.010, 1.016, 1.021, § 2º, 1.029 e 1.042, § 2º). Presidência ou Vice-Presidência no REsp, RE e agravo fica `[CONFIRMAR]` até a conferência no regimento interno do tribunal de origem; o plugin não fixa nenhuma das duas, nem no TJAM. Fórmula de abertura fixa, com a variante para mais de um advogado e, sem timbrado, "na [endereço]" no lugar de "descrito no rodapé" (decisão do Juliano em 04/12/2026). Tabela dos três espaços. Conferência final ganha endereçamento, abertura, espaços e referência pela numeração do sistema.
+- `scripts/peca_word.py` 1.1.0: `TC Endereçamento` com 24 pt depois; último bloco `identificacao` antes da `abertura` com 31 pt depois (a abertura deixou de ter 10 pt antes); `TC Tópico` com 26 pt antes, mantidos também depois de tabela. Modelos `peca` e `hc` sem "Excelentíssimo", com a fórmula nova e a linha da classe no modelo `peca`. A auditoria aponta endereçamento à pessoa e referência pela página do PDF; o `gerar` avisa quando a peça sai sem `--base` e a abertura remete ao rodapé. Autoteste de 35 para 44 verificações.
+
+### Núcleo comum e localização de documentos (todas as habilidades com núcleo)
+
+- `nucleo-comum.md`: em "Formato e arquivos", toda petição, mesmo só no chat, segue o endereçamento, a abertura e os espaços da referência Peça em Word.
+- `localizacao-de-documentos.md`: referência aos autos só pela numeração do sistema (Projudi "mov. 1.2", PJe "ID 123456789", e-SAJ "fls. 15", sistema que numera por página "pág. 15"), inclusive em relatórios, estudos de caso e notas. Sai a permissão de acrescentar a página do PDF nos relatórios. Na exportação do Projudi vale o "Ref. mov. x" do rodapé. Sem numeração do sistema no arquivo, diz-se que falta, sem estimar.
+
+### Regras das habilidades
+
+- Habeas Corpus: endereçamento ao tribunal ou ao relator em `redacao-pedidos.md`; parágrafo dos impetrantes com "com escritório profissional descrito no rodapé, local onde recebem intimações" (decisão do Juliano em 04/12/2026); item novo no checklist de `revisao-entrega.md`; `confronto-literal.md` pede a numeração do sistema.
+- Recursos aos Tribunais Superiores: `redacao-por-especie.md` com o destinatário de cada peça (Presidência ou Vice-Presidência no REsp, RE e agravo; relator no agravo regimental ou interno e nos embargos de declaração). Exemplo de entrega sem "p. 1".
+- Recurso de Apelação: endereçamento da interposição e das razões na conferência de `revisao-e-entrega.md`.
+- Peças Defensivas: verificação textual de `revisao-e-entrega.md` inclui endereçamento, abertura, espaços e referência.
+- Flagrante e Custódia: endereçamento ao juízo em `liberdade-provisoria-inicial.md`; lista de vícios sem página do arquivo em `entregas.md`.
+- Estudo de Caso (só referência aos autos): `analise-probatoria.md` e o exemplo de entrega sem página do PDF.
+- Preparação de Audiência: material de consulta sem página do arquivo em `planejamento-defensivo.md`.
+
+### Testes feitos e não feitos
+
+- Feitos em 04/12/2026: `verificar.py` sem erro, com os cinco `peca_word.py` idênticos e 44 verificações no autoteste; busca em todo o plugin por "Excelent", "Egrégi", "Colend", "página do arquivo", "do PDF" e "p. <"; petição intermediária fictícia de primeiro grau com dois advogados, gerada com timbrado fictício, em `testes/execucoes/0.15.0-regras-de-peticao/` (JSON, Word, PDF e imagem). Conferidos: endereçamento "AO JUÍZO DA 2ª VARA CRIMINAL DA COMARCA DE MANAUS/AM"; abertura no plural; espaços medidos no arquivo (24 pt, 31 pt e 32 pt antes de cada tópico, sendo 6 do parágrafo anterior e 26 do estilo), sem parágrafo vazio; referência "(Decisão de 10/11/2026, mov. 38.1)"; página renderizada no Word. A mesma peça gerada sem timbrado dispara o aviso de rodapé.
+- Não feitos: acionamento das habilidades em conversa nova com o plugin instalado; peça de tribunal (HC, apelação, REsp) gerada e renderizada; conferência do regimento interno do TJAM sobre Presidência ou Vice-Presidência.
+
+### Fora desta versão
+
+- `arquivos-de-continuidade.md` mantém a coluna de páginas e o atalho "p. <x-y> do PDF" no modelo do índice, que serve para achar o documento no arquivo exportado e é mantido também pela rotina do Projudi. A regra de 04/12/2026 não lista o índice; mudar depende do Juliano.
+
 ## 0.14.0
 
 Atos em sistemas judiciais: proibição absoluta de ciência, cumprimento, protocolo, juntada e habilitação pela IA. Motivo: o plugin já dizia que a decisão de protocolar é do advogado, mas nenhuma habilidade tratava de ciência de intimação, vários trechos condicionavam o protocolo a instrução ou autorização, e o núcleo comum deixava a instrução expressa do usuário prevalecer sobre todas as regras. Esses atos abrem ou encerram prazo e não têm volta.

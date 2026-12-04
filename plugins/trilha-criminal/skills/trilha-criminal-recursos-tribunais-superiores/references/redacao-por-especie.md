@@ -1,10 +1,10 @@
 # Redação por espécie
 
-Use depois de definir cabimento, prazo e obstáculos. Toda peça abre com a identificação precisa do ato impugnado e termina com pedidos numerados. Trechos da decisão recorrida são transcritos de forma literal e curta, com localização. A linguagem segue os mesmos critérios das demais skills da Trilha: parágrafos curtos, títulos por questão, sem adjetivação no lugar da demonstração, no máximo dois precedentes por tese, cada um com explicação da analogia.
+Use depois de definir cabimento, prazo e obstáculos. Toda peça abre com a identificação precisa do ato impugnado e termina com pedidos numerados. Trechos da decisão recorrida são transcritos de forma literal e curta, com localização. O endereçamento é sempre à instituição ou ao órgão, nunca à pessoa do julgador, conforme a seção "Endereçamento, abertura e espaços" de [Peça em Word](peca-em-word.md). A linguagem segue os mesmos critérios das demais skills da Trilha: parágrafos curtos, títulos por questão, sem adjetivação no lugar da demonstração, no máximo dois precedentes por tese, cada um com explicação da analogia.
 
 ## Recurso especial
 
-1. Petição de interposição ao tribunal de origem, com identificação do acórdão, da alínea do art. 105, III, da Constituição e do pedido de remessa.
+1. Petição de interposição dirigida à Presidência ou à Vice-Presidência do tribunal de origem, conforme quem faz a admissibilidade segundo o regimento interno (CPC, art. 1.029), por exemplo "À PRESIDÊNCIA DO TRIBUNAL DE JUSTIÇA DO ESTADO DE [UF]". Sem conferência no regimento vigente, use `[CONFIRMAR: Presidência ou Vice-Presidência, conforme o regimento interno]`. A petição traz a identificação do acórdão, da alínea do art. 105, III, da Constituição e do pedido de remessa.
 2. Razões: síntese do processo e do acórdão recorrido; cabimento e tempestividade, com a fonte do prazo; prequestionamento, com localização do trecho que decidiu cada questão.
 3. Uma seção por questão federal: dispositivo violado, interpretação adotada pelo acórdão com transcrição, interpretação correta, demonstração a partir das premissas fáticas fixadas e consequência.
 4. Divergência, quando invocada: identificação do paradigma, fonte oficial, confronto analítico entre as situações e as soluções.
@@ -16,7 +16,7 @@ Estrutura semelhante, com a questão constitucional em lugar da federal e prelim
 
 ## Agravo em recurso especial e em recurso extraordinário
 
-1. Identificação da decisão de inadmissão e de cada fundamento usado.
+1. Petição dirigida à Presidência ou à Vice-Presidência do tribunal de origem (CPC, art. 1.042, § 2º), com a mesma conferência no regimento; identificação da decisão de inadmissão e de cada fundamento usado.
 2. Impugnação específica de cada fundamento, na ordem da decisão, com transcrição do trecho e demonstração do erro.
 3. Breve retomada da questão de mérito apenas no necessário para mostrar a viabilidade do recurso.
 4. Pedidos: reforma da decisão de inadmissão e processamento do recurso, ou conhecimento do agravo para julgamento do recurso.
@@ -25,7 +25,7 @@ Fundamento não impugnado mantém a inadmissão. Confira antes se o fundamento f
 
 ## Agravo regimental e agravo interno
 
-1. Identificação da decisão agravada, da espécie de recurso escolhida e da fonte que a define, com o prazo conferido.
+1. Petição dirigida ao relator (CPC, art. 1.021, § 2º), por exemplo "AO MINISTRO RELATOR DO HABEAS CORPUS Nº [número]"; identificação da decisão agravada, da espécie de recurso escolhida e da fonte que a define, com o prazo conferido.
 2. Impugnação de cada fundamento da decisão monocrática, sem repetir integralmente as razões anteriores.
 3. Pedido de reconsideração pelo relator ou de submissão ao colegiado, conforme o regimento.
 4. Pedidos numerados.
@@ -34,7 +34,7 @@ Em agravo regimental contra inadmissão de recurso extraordinário com agravo, a
 
 ## Embargos de declaração
 
-1. Identificação do acórdão ou da decisão embargada.
+1. Petição dirigida ao relator, como "AO MINISTRO RELATOR DO RECURSO ESPECIAL Nº [número]"; identificação do acórdão ou da decisão embargada.
 2. Para cada vício, em tópico próprio: espécie do vício (omissão, contradição, obscuridade ou erro material), trecho exato com localização, questão ou argumento que deixou de ser enfrentado ou parte que se contradiz, e influência no resultado.
 3. Pedido de efeito infringente em item separado, somente quando a correção do vício alterar o resultado, com demonstração dessa consequência.
 4. Pedido de prequestionamento, quando for a finalidade, indicando a questão e o dispositivo.

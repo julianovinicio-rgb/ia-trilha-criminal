@@ -43,7 +43,7 @@ try:
 except ImportError:  # revisar-texto e parte do autoteste funcionam sem python-docx
     TEM_DOCX = False
 
-VERSAO = "1.0.0"
+VERSAO = "1.1.0"
 FONTE = "Times New Roman"
 PRETO = "000000"
 ATRIBUTOS_FONTE = ("ascii", "hAnsi", "eastAsia", "cs")
@@ -84,6 +84,10 @@ MARCAS = [
         r"|\bem outras palavras\b|\bpior ainda\b",
         re.IGNORECASE)),
     ("corrigir", "marcação de chat", re.compile(r"\*\*|__|^\s*#{1,6}\s|^\s*[-*•]\s|`", re.MULTILINE)),
+    ("corrigir", "página do PDF no lugar da numeração do sistema", re.compile(
+        r"\b(?:p|pp|pág|págs|página|páginas)\.?\s*\d+(?:\s*(?:a|-|–)\s*\d+)?\s+do\s+(?:arquivo|PDF)\b"
+        r"|\bPDF\b,?\s*(?:p|pp|pág|págs)\.\s*\d",
+        re.IGNORECASE)),
     ("conferir", "contraste fabricado (não é X, mas Y)", re.compile(
         r"\bnão (?:se trata|é|foi|era|está|são)\b(?: apenas| somente| só| meramente)?[^.;:?!]{1,80}?,\s*(?:mas|e sim|senão)\b",
         re.IGNORECASE)),
@@ -168,9 +172,11 @@ ESTILOS = {
     # nome: (tamanho, opções)
     "Normal": (12, dict(primeira=1.5)),
     "TC Título": (14, dict(negrito=True, alinha="centro", antes=12, depois=12, junto=True)),
-    "TC Tópico": (13, dict(negrito=True, alinha="esquerda", antes=12, junto=True)),
+    # Espaços entre blocos (regra de 04/12/2026): uma linha, cerca de 14 pt, antes de cada tópico
+    # e depois do endereçamento; duas linhas depois do último dado do processo (ver montar).
+    "TC Tópico": (13, dict(negrito=True, alinha="esquerda", antes=26, junto=True)),
     "TC Subtópico": (12, dict(negrito=True, alinha="esquerda", antes=10, depois=4, junto=True)),
-    "TC Endereçamento": (12, dict(negrito=True, alinha="centro", depois=10, junto=True)),
+    "TC Endereçamento": (12, dict(negrito=True, alinha="centro", depois=24, junto=True)),
     "TC Identificação": (11, dict(alinha="esquerda", depois=3)),
     "TC Abertura": (12, dict(junto=True)),
     "TC Pedido": (12, dict(primeira=1.5)),
@@ -186,6 +192,9 @@ ESTILOS = {
 }
 # Estilos que trazem texto alheio, fora da revisão de escrita automática.
 ESTILOS_ALHEIOS = {"TC Citação", "TC Transcrição", "TC Ementa"}
+DEPOIS_DOS_DADOS = 31  # pt depois do último dado do processo, antes da qualificação: duas linhas
+TRATAMENTO_NO_ENDERECAMENTO = re.compile(r"\b(?:EXCELENT[ÍI]SSIM[OA]S?|EGR[ÉE]GI[OA]S?|COLENDAS?|SENHOR(?:A|ES|AS)?)\b",
+                                         re.IGNORECASE)
 
 
 def _estilo(doc, nome, tamanho, negrito=False, italico=False, alinha="justificado",
@@ -451,6 +460,18 @@ def avisos_habeas_corpus(blocos):
     return avisos
 
 
+def avisos_abertura(blocos, com_timbrado):
+    """Sem timbrado, o rodapé não traz endereço: a abertura não pode remeter a ele."""
+    def texto(b):
+        return "".join(str(i["texto"]) for i in b.get("trechos", [{"texto": b.get("texto", "")}]))
+    if com_timbrado:
+        return []
+    if any(b.get("tipo") == "abertura" and "no rodapé" in texto(b) for b in blocos):
+        return ["a peça saiu sem timbrado e o rodapé não traz endereço: na abertura, troque "
+                "'descrito no rodapé' por 'na [endereço]' e gere de novo."]
+    return []
+
+
 def montar(doc, blocos):
     if not isinstance(blocos, list) or not blocos:
         raise ErroEntrada("a entrada precisa de uma lista 'blocos' não vazia.")
@@ -476,15 +497,16 @@ def montar(doc, blocos):
                 doc.paragraphs[-1].paragraph_format.keep_with_next = False
                 _anexos(doc, bloco)
             else:
+                if tipo == "abertura" and anterior == "identificacao":
+                    # duas linhas entre o último dado do processo e a qualificação, pelo estilo, nunca por parágrafo vazio
+                    doc.paragraphs[-1].paragraph_format.space_after = Pt(DEPOIS_DOS_DADOS)
                 p = _texto(doc, bloco)
-                if anterior == "tabela":
+                if anterior == "tabela" and tipo != "topico":
                     p.paragraph_format.space_before = Pt(10)  # respiro depois do quadro, sem parágrafo vazio
                 elif tipo == "fecho" and anterior != "fecho":
                     p.paragraph_format.space_before = Pt(12)
                 elif tipo == "assinatura" and anterior == "fecho":
                     p.paragraph_format.space_before = Pt(24)
-                elif tipo == "abertura" and anterior == "identificacao":
-                    p.paragraph_format.space_before = Pt(10)
         except ErroEntrada as erro:
             raise ErroEntrada(f"bloco {n} ({tipo}): {erro}") from None
         anterior = tipo
@@ -540,6 +562,9 @@ def auditar(doc):
     for t in inteiros:
         forma.append(f"parágrafo inteiro em negrito: {t}…")
     for p in paragrafos:
+        if p.style is not None and p.style.name == "TC Endereçamento" and TRATAMENTO_NO_ENDERECAMENTO.search(p.text):
+            forma.append(f"endereçamento à pessoa, e não ao juízo ou órgão: {p.text[:60]}")
+    for p in paragrafos:
         if p.style is not None and p.style.name in ESTILOS_ALHEIOS:
             continue
         achados.extend(marcas_no_texto(p.text))
@@ -567,13 +592,16 @@ def relatorio_word(forma, achados, pendencias):
 
 MODELOS = {
     "peca": {"blocos": [
-        {"tipo": "enderecamento", "texto": "EXCELENTÍSSIMO SENHOR JUIZ DE DIREITO DA [VARA] DA COMARCA DE [COMARCA]"},
+        {"tipo": "enderecamento", "texto": "AO JUÍZO DA [VARA] DA COMARCA DE [COMARCA]"},
         {"tipo": "identificacao", "texto": "Processo nº [número]"},
+        {"tipo": "identificacao", "texto": "Ação penal"},
         {"tipo": "abertura", "trechos": [
             {"texto": "[NOME DO ACUSADO]", "negrito": True},
-            {"texto": ", já qualificado nos autos, por seu advogado, com endereço profissional na [endereço], vem apresentar"}]},
+            {"texto": ", já qualificado nos autos da ação penal em epígrafe, por intermédio de seu advogado "
+                      "infra-assinado, com escritório profissional descrito no rodapé, local onde recebe intimações, "
+                      "vem, respeitosamente, perante Vossa Excelência, apresentar"}]},
         {"tipo": "titulo", "texto": "Resposta à acusação"},
-        {"tipo": "abertura", "texto": "com fundamento nos arts. 396 e 396-A do Código de Processo Penal, pelas razões a seguir."},
+        {"tipo": "abertura", "texto": "com fundamento nos arts. 396 e 396-A do Código de Processo Penal, pelas razões a seguir expostas."},
         {"tipo": "topico", "texto": "1. Síntese da acusação"},
         {"tipo": "corpo", "texto": "[Parágrafo com uma ideia completa, datado e localizado nos autos.]"},
         {"tipo": "subtopico", "texto": "1.1. [Questão concreta]"},
@@ -593,13 +621,13 @@ MODELOS = {
         {"tipo": "anexos", "itens": ["Doc. 01: [descrição]"]},
     ]},
     "hc": {"blocos": [
-        {"tipo": "enderecamento", "texto": "EXCELENTÍSSIMO SENHOR DESEMBARGADOR PRESIDENTE DO TRIBUNAL DE JUSTIÇA DO ESTADO DE [UF]"},
+        {"tipo": "enderecamento", "texto": "AO TRIBUNAL DE JUSTIÇA DO ESTADO DE [UF]"},
         {"tipo": "identificacao", "texto": "Paciente: [nome] ([situação de liberdade])"},
         {"tipo": "identificacao", "texto": "Autoridade coatora: [juízo]"},
         {"tipo": "identificacao", "texto": "Processo de origem: [número]"},
         {"tipo": "abertura", "trechos": [
             {"texto": "[NOME DO ADVOGADO]", "negrito": True},
-            {"texto": ", advogado inscrito na OAB/[UF] sob o nº [número], com escritório profissional na [endereço], onde recebe intimações, vem, com fundamento no art. 5º, LXVIII, da Constituição Federal e nos arts. 647 e seguintes do Código de Processo Penal, impetrar"}]},
+            {"texto": ", advogado inscrito na OAB/[UF] sob o nº [número], com escritório profissional descrito no rodapé, local onde recebe intimações, vem, com fundamento no art. 5º, LXVIII, da Constituição Federal e nos arts. 647 e seguintes do Código de Processo Penal, impetrar"}]},
         {"tipo": "titulo", "texto": "Habeas corpus com pedido liminar"},
         {"tipo": "abertura", "trechos": [
             {"texto": "em favor de "}, {"texto": "[NOME DO PACIENTE]", "negrito": True},
@@ -655,6 +683,16 @@ def autoteste():
     confere("aviso de habeas corpus", not avisos_habeas_corpus(MODELOS["hc"]["blocos"]))
     confere("aviso de habeas corpus incompleto",
             len(avisos_habeas_corpus([{"tipo": "titulo", "texto": "Habeas corpus"}])) == 4)
+    confere("página do PDF como referência", tem("(Decisão de 02/03/2026, p. 412 do PDF)",
+                                                 "página do PDF no lugar da numeração do sistema"))
+    confere("numeração do sistema não é página do PDF", not tem(
+        "(Decisão de 02/03/2026, mov. 98.1) e fls. 15; ID 123456789; pág. 15; PDF de 212 páginas.",
+        "página do PDF no lugar da numeração do sistema"))
+    confere("modelos endereçados à instituição", not any(
+        TRATAMENTO_NO_ENDERECAMENTO.search(b["texto"]) for m in MODELOS.values()
+        for b in m["blocos"] if b.get("tipo") == "enderecamento"))
+    confere("aviso de rodapé sem timbrado", avisos_abertura(MODELOS["peca"]["blocos"], False)
+            and not avisos_abertura(MODELOS["peca"]["blocos"], True))
     if not TEM_DOCX:
         return feitos, "geração não testada: python-docx ausente neste Python"
 
@@ -672,6 +710,14 @@ def autoteste():
         confere("fonte do corpo", doc.styles["Normal"].font.name == FONTE)
         confere("corpo justificado com recuo", abs(doc.styles["Normal"].paragraph_format.first_line_indent - Cm(1.5)) < Cm(0.01))
         confere("título em maiúsculas", any(p.text == "HABEAS CORPUS COM PEDIDO LIMINAR" for p in doc.paragraphs))
+        confere("uma linha depois do endereçamento", doc.styles["TC Endereçamento"].paragraph_format.space_after == Pt(24))
+        confere("uma linha antes do tópico", doc.styles["TC Tópico"].paragraph_format.space_before == Pt(26))
+        ultimo_dado = [p for p in doc.paragraphs if p.style.name == "TC Identificação"][-1]
+        confere("duas linhas depois do último dado do processo",
+                ultimo_dado.paragraph_format.space_after == Pt(DEPOIS_DOS_DADOS))
+        confere("outros dados sem o espaço duplo", all(
+            p.paragraph_format.space_after is None
+            for p in [p for p in doc.paragraphs if p.style.name == "TC Identificação"][:-1]))
         pedido = next(p for p in doc.paragraphs if p.style.name == "TC Pedido")
         confere("letra do pedido em negrito", pedido.runs[0].text == "a)" and pedido.runs[0].bold)
         confere("número de página no rodapé", "PAGE" in doc.sections[0].footer._element.xml)
@@ -687,6 +733,7 @@ def autoteste():
         except ErroEntrada:
             feitos.append("quebra de linha recusada")
         ruim = novo_documento()
+        ruim.add_paragraph("EXCELENTÍSSIMO SENHOR JUIZ DE DIREITO DA 1ª VARA CRIMINAL", "TC Endereçamento")
         p = ruim.add_paragraph("A prova — frágil — não basta.")
         p.runs[0].font.color.rgb = RGBColor.from_string("1B365D")
         ruim.add_paragraph()
@@ -695,6 +742,7 @@ def autoteste():
         confere("auditoria acha cor", any("cor" in f for f in forma))
         confere("auditoria acha parágrafo vazio", any("vazio" in f for f in forma))
         confere("auditoria acha travessão", any(d == "travessão" for _, d, _ in achados))
+        confere("auditoria acha endereçamento à pessoa", any("endereçamento" in f for f in forma))
     finally:
         if os.path.exists(caminho):
             os.remove(caminho)
@@ -774,6 +822,8 @@ def main(argv=None):
     print(args.saida)
     for aviso in avisos_habeas_corpus(blocos):
         print("Aviso (habeas corpus): " + aviso)
+    for aviso in avisos_abertura(blocos, bool(args.base)):
+        print("Aviso (abertura): " + aviso)
     print(relatorio_word(*auditar(Document(args.saida))))
     return 0
 

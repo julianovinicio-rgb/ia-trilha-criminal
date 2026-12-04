@@ -10,7 +10,7 @@ Pedido simulado: "Identifique o recurso cabível e o prazo contra esta decisão 
 
 | Dado | Valor | Fonte |
 |---|---|---|
-| Ato impugnado | Decisão monocrática do relator que não conheceu do agravo em recurso especial | Decisão recebida, p. 1 |
+| Ato impugnado | Decisão monocrática do relator que não conheceu do agravo em recurso especial | Decisão recebida; a numeração do sistema não consta do arquivo |
 | Recurso cabível | Agravo regimental | RISTJ, art. 258, lido no portal do STJ em [data da execução] |
 | Publicação | `[CONFIRMAR]` A decisão recebida não traz certidão de publicação | Não localizada |
 | Regime de contagem | Dias corridos | CPP, art. 798, conferido no Planalto em [data da execução] |

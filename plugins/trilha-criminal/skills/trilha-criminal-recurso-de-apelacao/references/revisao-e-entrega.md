@@ -7,12 +7,13 @@ Revisão de título não exige auditoria integral. Conferência para protocolo e
 Verifique:
 
 - Identificação dos recorrentes, processo, órgão, decisão, datas e subscritores.
+- Endereçamento à instituição, sem "Excelentíssimo", "Egrégio" ou "Colenda": interposição "AO JUÍZO DA [VARA] DA COMARCA DE [COMARCA]" e razões "AO TRIBUNAL DE JUSTIÇA DO ESTADO DE [UF]"; petição posterior, já com relator, "AO DESEMBARGADOR RELATOR DA APELAÇÃO CRIMINAL Nº [número]". Abertura e espaços conforme [Peça em Word](peca-em-word.md).
 - Cobertura documental, status das fontes e ausência de atribuições coletivas indevidas.
 - Cabimento e tempestividade, quando houver documentação para confirmá-los.
 - Enfrentamento dos fundamentos autônomos desfavoráveis, sem alegações fictícias de omissão.
 - Correspondência entre transcrições e originais, referências e localizações.
 - Pertinência e atualização dos precedentes realmente usados; com prazo curto, mantenha na peça apenas o precedente efetivamente verificado e retire o restante.
-- Referências a documentos dos autos, na peça, apenas pelo identificador do sistema, sem página do arquivo PDF, conforme [Localização de documentos](localizacao-de-documentos.md).
+- Referências a documentos dos autos, na peça e nas notas, apenas pelo identificador do sistema, nunca pela página do arquivo PDF, conforme [Localização de documentos](localizacao-de-documentos.md).
 - Correspondência de cada rótulo e referência de precedente ou súmula com o destino efetivamente aberto do link final, conforme [Admissibilidade e fontes](admissibilidade-e-fontes.md); diferencie divergência confirmada, fonte indireta e acesso pendente.
 - Coerência entre tese principal, alternativas e pedidos por recorrente.
 - Dosimetria e efeitos em cada cenário, sem contas aproximadas ocultas.

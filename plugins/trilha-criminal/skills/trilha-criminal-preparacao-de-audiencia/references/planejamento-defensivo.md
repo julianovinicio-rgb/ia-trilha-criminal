@@ -21,7 +21,7 @@ Avalie a melhor resposta adversa plausível para planejar reação. Identifique 
 
 ## Material de consulta
 
-Organize uma visão rápida com cliente, objetivo, pontos prioritários, referências decisivas e pedidos que possam precisar de decisão. Em seguida, disponha roteiros por pessoa e documentos para eventual confronto. Use localização verificável, conforme [Localização de documentos](localizacao-de-documentos.md): identificador do sistema confirmado, trecho de mídia conferido e, para uso do advogado, página do arquivo quando ajudar a achar o documento durante o ato. Separe a folha dos autos da página do arquivo.
+Organize uma visão rápida com cliente, objetivo, pontos prioritários, referências decisivas e pedidos que possam precisar de decisão. Em seguida, disponha roteiros por pessoa e documentos para eventual confronto. Use localização verificável, conforme [Localização de documentos](localizacao-de-documentos.md): identificador do sistema confirmado e trecho de mídia conferido, nunca a página do arquivo PDF. Se a numeração do sistema não aparecer no arquivo, registre que falta.
 
 Tenha os documentos de confronto localizáveis, com contexto suficiente para preservar negativas, ressalvas e sequência. Não recorte frase para criar incompatibilidade aparente. Diferencie contradição material, mudança explicável de precisão, omissão e complementação.
 

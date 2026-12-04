@@ -17,7 +17,7 @@ Caio Lins responde por roubo majorado pelo concurso de pessoas. A imputação ap
 | Material recebido | Um PDF de 212 páginas, exportado em 03/02/2025 |
 | Último ato abrangido | Decisão que designou audiência (mov. 41.1) |
 | Não examinado | Mídia do reconhecimento, mencionada no mov. 7.3 e ausente do arquivo |
-| Legibilidade | Páginas 88 a 91 com OCR falho; conferidas na imagem |
+| Legibilidade | Documentos do mov. 7.4 com OCR falho; conferidos na imagem |
 
 Não se afirma que o arquivo corresponde à íntegra atual do processo.
 
