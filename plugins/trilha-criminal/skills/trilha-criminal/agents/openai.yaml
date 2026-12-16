@@ -1,0 +1,6 @@
+interface:
+  display_name: "Trilha Criminal"
+  short_description: "Menu de entrada: escolha o trabalho e siga para a habilidade certa"
+  default_prompt: "Use $trilha-criminal para ver o que a IA Trilha Criminal faz e escolher por onde começar."
+policy:
+  allow_implicit_invocation: true

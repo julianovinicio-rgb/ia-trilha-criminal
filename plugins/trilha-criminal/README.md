@@ -1,8 +1,8 @@
 # IA Trilha Criminal
 
-Versão 0.15.0, distribuída aos alunos da Trilha Criminal.
+Versão 0.16.0, distribuída aos alunos da Trilha Criminal.
 
-O plugin reúne nove habilidades independentes. Use a função correspondente ao pedido, sem impor uma sequência obrigatória ou iniciar atividades não solicitadas.
+O plugin reúne nove habilidades independentes e uma porta de entrada, que apresenta o menu quando o plugin é chamado sem pedido definido. Use a função correspondente ao pedido, sem impor uma sequência obrigatória ou iniciar atividades não solicitadas.
 
 | Trabalho | Habilidade |
 |---|---|
@@ -19,6 +19,16 @@ O plugin reúne nove habilidades independentes. Use a função correspondente ao
 Preventiva decretada depois da custódia é tratada pelas habilidades de Habeas Corpus ou de Peças Defensivas. Habeas corpus e RHC permanecem na habilidade de Habeas Corpus, e a apelação permanece na habilidade própria. A habilidade de Cálculos Penais faz a conta; a escolha do recurso cabível continua na habilidade do recurso. A habilidade de Transcrição só transforma a gravação em texto; o estudo do que foi dito continua nas demais.
 
 Quem está começando deve ler o [Guia de início](GUIA-DE-INICIO.md). As condições de uso estão em [LICENSE.md](LICENSE.md).
+
+## Porta de entrada
+
+A habilidade `trilha-criminal`, com o mesmo nome do plugin, entra quando o usuário chama a Trilha Criminal sem dizer o que quer, cumprimenta, pergunta o que o plugin faz ou envia documentos sem pedido. Ela mostra a linha "Criada por @trilhacriminal" e um menu de sete trabalhos, organizados pelo momento do caso: estudar um processo, cliente preso agora, peça, audiência, recurso, cálculo e transcrição. O usuário responde com o número ou com as próprias palavras, e a porta de entrada encaminha para a habilidade correspondente.
+
+Com a pasta do caso acessível e um `DIRETRIZES-DO-CASO.md` nela, a abertura deixa de ser genérica: resume cliente, fase e situação conforme as diretrizes, com a data delas, e sugere até três próximos passos tirados do que já está registrado. Ela lê só as diretrizes e, se preciso, o índice. Não abre os autos nem inicia estudo.
+
+Pedido que já indica o trabalho não passa pelo menu: entra direto a habilidade correspondente, sem saudação. O crédito aparece só nessa abertura, nunca em peça, relatório, nota ao advogado ou Word.
+
+Por ser só de encaminhamento, a porta de entrada não traz as referências comuns descritas nas seções seguintes. As regras passam a valer pela habilidade para a qual ela encaminha.
 
 ## Exemplos de uso
 
@@ -123,3 +133,4 @@ Autoria: Juliano Negreiros. Uso e distribuição sujeitos à autorização do ti
 - **0.13.0:** nova habilidade Transcrição, que transcreve gravações no próprio computador do usuário, sem enviar a mídia a nenhum serviço, com minutagem em cada trecho e marcação dos trechos a conferir primeiro.
 - **0.14.0:** atos em sistemas judiciais: a IA nunca dá ciência, cumpre intimação, protocola, junta documento ou se habilita, nem com pedido do usuário; consultar e baixar continuam permitidos.
 - **0.15.0:** regras gerais de petição: endereçamento à instituição ou ao órgão, sem "Excelentíssimo"; fórmula de abertura fixa; espaços entre os blocos pelos estilos; referência aos autos só pela numeração do sistema, nunca pela página do PDF.
+- **0.16.0:** porta de entrada: chamado sem pedido definido, o plugin mostra a linha "Criada por @trilhacriminal" e um menu de sete trabalhos, sugere o próximo passo quando o caso tem diretrizes e encaminha para a habilidade certa; pedido claro continua indo direto ao trabalho.

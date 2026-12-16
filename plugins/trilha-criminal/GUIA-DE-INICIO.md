@@ -6,6 +6,8 @@ Este guia é para quem acabou de instalar o plugin IA Trilha Criminal. Leva cinc
 
 Ele ensina ao assistente um método de trabalho defensivo criminal. São nove habilidades, cada uma para um tipo de trabalho. Você não precisa decorar os nomes: descreva o que quer e a habilidade certa é acionada. Se preferir, chame pelo nome no seletor de habilidades.
 
+**Não sabe por onde começar?** Chame a Trilha Criminal sem dizer mais nada. Aparece um menu com sete caminhos: estudar um processo, cliente preso agora, peça, audiência, recurso, cálculo e transcrição. Responda com o número ou com as suas palavras. Se a pasta do cliente já tiver o arquivo de diretrizes do caso, o assistente sugere o próximo passo daquele caso.
+
 | Você precisa de | Diga algo como |
 |---|---|
 | Entender um processo e achar as teses | "Estude este processo. Meu cliente é [nome]. Meu objetivo é [objetivo]." |
@@ -57,6 +59,7 @@ Os documentos que você envia são tratados como fonte do caso. O método proíb
 ## Se algo sair errado
 
 - **A habilidade errada foi acionada:** chame a certa pelo nome.
+- **O menu apareceu e você já tinha dito o que queria:** repita o pedido em uma frase. Pedido claro vai direto ao trabalho.
 - **A conta veio sem memória de cálculo:** a habilidade de cálculos não entrou. Chame-a pelo nome, `/trilha-criminal-calculos-penais`, e repita o pedido.
 - **A transcrição não começou:** confira se você está no aplicativo de computador e se a gravação está numa pasta que o assistente alcança. Se a instalação do programa falhar, o assistente mostra o erro e para; rede restrita ou antivírus costumam ser a causa.
 - **A entrega veio longa demais:** peça o recorte. "Só o capítulo da dosimetria."

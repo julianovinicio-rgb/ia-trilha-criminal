@@ -2,6 +2,29 @@
 
 As versões anteriores à 0.4.1 estão resumidas no histórico do [README](README.md).
 
+## 0.16.0
+
+Porta de entrada do plugin. Motivo: as nove habilidades só entravam quando o pedido batia com a descrição de uma delas. Quem chamava o plugin sem dizer o que queria, ou enviava documentos sem pedido, não recebia orientação, e o perfil @trilhacriminal não aparecia em lugar nenhum. O desenho foi decidido pelo Juliano em 07/12/2026: menu de sete opções por momento do caso; linha "Criada por @trilhacriminal"; pedido claro vai direto ao trabalho, sem saudação; crédito só no menu, fora da nota ao advogado.
+
+### Nova habilidade `trilha-criminal`
+
+- `skills/trilha-criminal/SKILL.md`: entra quando o usuário chama a Trilha Criminal ou o plugin sem pedido, cumprimenta, pergunta o que o plugin faz ou envia documentos sem pedido. Mostra o título, a linha de crédito com o link do Instagram e o menu: estudar um processo; cliente preso agora; redigir ou revisar uma peça; preparar audiência, plenário ou sustentação oral; recorrer; calcular; transcrever. Aceita número ou linguagem natural.
+- Tabela de encaminhamento de cada opção para a habilidade correspondente, com as fronteiras já existentes (flagrante e custódia até o fim da audiência; preventiva posterior em Habeas Corpus ou Peças Defensivas; sustentação oral na habilidade do recurso). Opção com mais de um destino admite uma única pergunta curta.
+- Sugestão a partir do caso: com `DIRETRIZES-DO-CASO.md` acessível ou anexado, a abertura resume cliente, fase e situação com a data das diretrizes e sugere até três próximos passos, tirados de "Próximos passos e prazos" e de "Propostas em aberto". Lê só as diretrizes e, se preciso, o índice; não abre os autos, não escreve nos arquivos de continuidade e não recalcula prazo.
+- Limites: crédito nunca em peça, relatório, nota ao advogado, arquivo de fontes ou Word; nenhum ato em sistema judicial; a abertura não se repete na mesma conversa.
+- `agents/openai.yaml` da nova habilidade.
+- A habilidade não tem núcleo comum nem as demais referências compartilhadas, como a Transcrição: ela só encaminha, e as regras valem pela habilidade de destino.
+
+### Documentação e manifestos
+
+- Manifestos: versão 0.16.0 e menção ao menu de entrada na descrição longa.
+- README: seção "Porta de entrada" e entrada no histórico. Guia de início: parágrafo "Não sabe por onde começar?" e item novo em "Se algo sair errado".
+
+### Testes feitos e não feitos
+
+- Feitos em 07/12/2026: `verificar.py` sem erro, com dez pastas em `skills`.
+- Não feitos: acionamento em conversa nova com o plugin instalado, no site, no aplicativo e no Claude Code. Falta confirmar que chamar o plugin sem texto aciona a porta de entrada, que pedido claro não passa pelo menu e que a abertura com diretrizes se comporta como descrito. O endereço do Instagram na linha de crédito (`instagram.com/trilhacriminal`) foi escrito a partir do nome do perfil e não foi aberto.
+
 ## 0.15.0
 
 Regras gerais de petição aprovadas pelo Juliano em 04/12/2026: endereçamento, fórmula de abertura, espaços entre os blocos e referência aos autos. Valem para todas as petições, em qualquer área.
