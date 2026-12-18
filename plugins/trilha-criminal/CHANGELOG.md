@@ -2,6 +2,26 @@
 
 As versões anteriores à 0.4.1 estão resumidas no histórico do [README](README.md).
 
+## 0.17.0
+
+Ver vídeo do processo. Motivo: a Transcrição só passa a fala para texto, e boa parte da prova em vídeo (câmera de segurança, abordagem, vídeo de celular) está na imagem. Função aprovada pelo Juliano em dezembro de 2026.
+
+### Nova habilidade `trilha-criminal-video`
+
+- `scripts/ver_video.py` 0.1.0: tira imagens do vídeo no computador do usuário e monta folhas com até nove, com o minuto escrito acima de cada uma. Aceita trecho, intervalo, momentos exatos, todos os quadros de um trecho curto (`--todos`) e recorte ampliado (`--ampliar`). Grava em pasta nova a cada vez, com índice que registra SHA-256, escolha dos quadros e minuto. Não altera o vídeo. Usa PyAV e Pillow, cerca de 40 MB de download, em ambiente separado do da Transcrição; dispensa ffmpeg.
+- `SKILL.md`: visão geral e depois aproximação; pergunta sobre gesto ou entrega exige exame de perto de todo o período de proximidade; separação entre o que se vê e o que se deduz; o que não aparece nas imagens não prova que não ocorreu; sem identificação de pessoas, sem perícia; regra para conteúdo sensível; aviso de que as imagens são lidas na conversa, embora o vídeo não seja enviado.
+
+### Ligações com o restante
+
+- Porta de entrada: o item 7 passa de "Transcrever uma gravação" para "Áudio e vídeo", com uma pergunta curta quando não der para saber se é a fala ou a imagem. O menu continua com sete itens.
+- Remissões na Transcrição, no Estudo de Caso (`analise-probatoria.md`) e na Preparação de Audiência (`atualizacao-da-audiencia.md`).
+- Manifestos, README e guia de início atualizados para dez habilidades.
+
+### Testes feitos e não feitos
+
+- Feitos em 18/12/2026: `verificar.py` sem erro, com 28 verificações no autoteste do script; minuto conferido contra contador gravado na imagem em MP4, em TS com início deslocado, em vídeo girado e em AVI com pixel não quadrado; arquivo só de áudio, cortado, danificado e de formato sem minutagem; instalação por `uv` e pelo comando `preparar`, no Windows. Um agente sem conhecimento do gabarito seguiu a habilidade sobre vídeo fictício de câmera: localizou o gesto de meio segundo, não afirmou a entrega e não identificou pessoas. As falhas que ele apontou (minutos repetidos por arredondamento, quadros pulados, regra fraca para gesto rápido) foram corrigidas antes desta versão; a execução completa não foi repetida depois da correção.
+- Não feitos: vídeo real de câmera, escuro ou tremido; formatos próprios de gravador de câmera; macOS; acionamento em conversa nova com o plugin instalado.
+
 ## 0.16.0
 
 Porta de entrada do plugin. Motivo: as nove habilidades só entravam quando o pedido batia com a descrição de uma delas. Quem chamava o plugin sem dizer o que queria, ou enviava documentos sem pedido, não recebia orientação, e o perfil @trilhacriminal não aparecia em lugar nenhum. O desenho foi decidido pelo Juliano em 07/12/2026: menu de sete opções por momento do caso; linha "Criada por @trilhacriminal"; pedido claro vai direto ao trabalho, sem saudação; crédito só no menu, fora da nota ao advogado.

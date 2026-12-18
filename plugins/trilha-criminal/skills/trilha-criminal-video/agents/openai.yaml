@@ -1,0 +1,6 @@
+interface:
+  display_name: "Trilha Criminal Vídeo"
+  short_description: "Vê o vídeo e descreve a cena, com o minuto"
+  default_prompt: "Use $trilha-criminal-video para ver este vídeo no meu computador e descrever o que aparece, com o minuto de cada cena."
+policy:
+  allow_implicit_invocation: true

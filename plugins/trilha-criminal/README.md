@@ -1,8 +1,8 @@
 # IA Trilha Criminal
 
-Versão 0.16.0, distribuída aos alunos da Trilha Criminal.
+Versão 0.17.0, distribuída aos alunos da Trilha Criminal.
 
-O plugin reúne nove habilidades independentes e uma porta de entrada, que apresenta o menu quando o plugin é chamado sem pedido definido. Use a função correspondente ao pedido, sem impor uma sequência obrigatória ou iniciar atividades não solicitadas.
+O plugin reúne dez habilidades independentes e uma porta de entrada, que apresenta o menu quando o plugin é chamado sem pedido definido. Use a função correspondente ao pedido, sem impor uma sequência obrigatória ou iniciar atividades não solicitadas.
 
 | Trabalho | Habilidade |
 |---|---|
@@ -15,14 +15,15 @@ O plugin reúne nove habilidades independentes e uma porta de entrada, que apres
 | Recurso especial, extraordinário, agravos, embargos, reclamação e tutela de urgência no STJ e no STF | Trilha Criminal Recursos nos Tribunais Superiores |
 | Calcular prescrição, prazo processual, pena e requisito temporal da execução, com memória de cálculo | Trilha Criminal Cálculos Penais |
 | Transcrever gravação de audiência, depoimento ou outra mídia no próprio computador, com minutagem | Trilha Criminal Transcrição |
+| Ver um vídeo do processo e descrever o que aparece, com o minuto de cada cena | Trilha Criminal Vídeo |
 
-Preventiva decretada depois da custódia é tratada pelas habilidades de Habeas Corpus ou de Peças Defensivas. Habeas corpus e RHC permanecem na habilidade de Habeas Corpus, e a apelação permanece na habilidade própria. A habilidade de Cálculos Penais faz a conta; a escolha do recurso cabível continua na habilidade do recurso. A habilidade de Transcrição só transforma a gravação em texto; o estudo do que foi dito continua nas demais.
+Preventiva decretada depois da custódia é tratada pelas habilidades de Habeas Corpus ou de Peças Defensivas. Habeas corpus e RHC permanecem na habilidade de Habeas Corpus, e a apelação permanece na habilidade própria. A habilidade de Cálculos Penais faz a conta; a escolha do recurso cabível continua na habilidade do recurso. A habilidade de Transcrição só transforma a gravação em texto, e a de Vídeo só descreve o que aparece na imagem; o estudo do conteúdo continua nas demais.
 
 Quem está começando deve ler o [Guia de início](GUIA-DE-INICIO.md). As condições de uso estão em [LICENSE.md](LICENSE.md).
 
 ## Porta de entrada
 
-A habilidade `trilha-criminal`, com o mesmo nome do plugin, entra quando o usuário chama a Trilha Criminal sem dizer o que quer, cumprimenta, pergunta o que o plugin faz ou envia documentos sem pedido. Ela mostra a linha "Criada por @trilhacriminal" e um menu de sete trabalhos, organizados pelo momento do caso: estudar um processo, cliente preso agora, peça, audiência, recurso, cálculo e transcrição. O usuário responde com o número ou com as próprias palavras, e a porta de entrada encaminha para a habilidade correspondente.
+A habilidade `trilha-criminal`, com o mesmo nome do plugin, entra quando o usuário chama a Trilha Criminal sem dizer o que quer, cumprimenta, pergunta o que o plugin faz ou envia documentos sem pedido. Ela mostra a linha "Criada por @trilhacriminal" e um menu de sete trabalhos, organizados pelo momento do caso: estudar um processo, cliente preso agora, peça, audiência, recurso, cálculo, e áudio e vídeo. O usuário responde com o número ou com as próprias palavras, e a porta de entrada encaminha para a habilidade correspondente.
 
 Com a pasta do caso acessível e um `DIRETRIZES-DO-CASO.md` nela, a abertura deixa de ser genérica: resume cliente, fase e situação conforme as diretrizes, com a data delas, e sugere até três próximos passos tirados do que já está registrado. Ela lê só as diretrizes e, se preciso, o índice. Não abre os autos nem inicia estudo.
 
@@ -73,7 +74,15 @@ A saída traz o texto com a minutagem de cada trecho, a legenda em `.srt` e os d
 
 Transcrição automática não identifica quem fala, erra nomes, números e trechos com ruído e pode criar frases em silêncio. Ela orienta a leitura e a localização de trechos; citação literal exige conferência na mídia. O tempo de processamento depende do computador e pode passar da duração da gravação.
 
-Por ser uma habilidade de apoio, a Transcrição não traz as referências comuns descritas nas seções seguintes: onde elas falam em todas as habilidades, entenda-se as outras oito. As regras de sigilo e de limite de afirmação que lhe cabem estão no próprio `SKILL.md`.
+Por serem habilidades de apoio, a Transcrição e o Vídeo não trazem as referências comuns descritas nas seções seguintes: onde elas falam em todas as habilidades, entenda-se as outras oito. As regras de sigilo e de limite de afirmação que lhes cabem estão no próprio `SKILL.md` de cada uma.
+
+## Vídeo
+
+A habilidade Vídeo traz o arquivo `scripts/ver_video.py`, que tira imagens de um vídeo no computador do usuário e monta folhas com até nove quadros, com o minuto escrito acima de cada um. O assistente lê essas imagens e descreve a cena, cruzando com a transcrição quando ela existir. Serve para câmera de segurança, câmera corporal, abordagem, vídeo de celular e audiência gravada.
+
+O vídeo não é alterado nem enviado. As imagens tiradas dele, porém, são lidas pelo assistente na conversa, como qualquer documento enviado. Na primeira vez é baixado um programa de cerca de 40 MB, separado do programa de transcrição. Não é preciso instalar o ffmpeg. Depende do mesmo ambiente da Transcrição: execução de programas no computador do usuário.
+
+São fotos em sequência, e não movimento contínuo: gesto rápido pode ficar entre dois quadros, e o que não aparece nos quadros não prova que não ocorreu. A habilidade não identifica pessoas, não é perícia e indica os minutos que o advogado deve assistir no original. Cada extração fica em pasta própria, com um índice que registra o SHA-256 do vídeo, o intervalo e o minuto de cada quadro.
 
 ## Conferência legislativa
 
@@ -101,7 +110,7 @@ Todas as habilidades têm o arquivo `references/arquivos-de-continuidade.md`, co
 
 Relatórios anteriores orientam o trabalho. Afirmações decisivas devem ser conferidas nas fontes acessíveis, com indicação das lacunas e do último ato abrangido. Um pedido de estudo não autoriza automaticamente redigir uma peça.
 
-O pacote contém instruções, referências metodológicas, o script de cálculo da habilidade Cálculos Penais, o script de Word das habilidades que redigem petição e o script de transcrição. O programa de transcrição e o modelo não vêm no pacote: são baixados no computador do usuário no primeiro uso. Não inclui autos, peças reais usadas como amostras, credenciais, catálogo de precedentes verificados, servidor próprio ou ferramentas de protocolo. A leitura, o OCR, a pesquisa e a criação de arquivos dependem das capacidades disponíveis na conversa. Não configura por si só acesso a tribunais, protocolo, escuta automática ou monitoramento de audiência.
+O pacote contém instruções, referências metodológicas, o script de cálculo da habilidade Cálculos Penais, o script de Word das habilidades que redigem petição, o script de transcrição e o de imagens de vídeo. Os programas de transcrição e de leitura de vídeo e o modelo não vêm no pacote: são baixados no computador do usuário no primeiro uso. Não inclui autos, peças reais usadas como amostras, credenciais, catálogo de precedentes verificados, servidor próprio ou ferramentas de protocolo. A leitura, o OCR, a pesquisa e a criação de arquivos dependem das capacidades disponíveis na conversa. Não configura por si só acesso a tribunais, protocolo, escuta automática ou monitoramento de audiência.
 
 Toda jurisprudência é pesquisada e conferida na própria execução. Os poucos julgados lidos na formação do Habeas Corpus ficam em `pistas-de-pesquisa.md`, com data e validade, apenas como ponto de partida. Onde um dado não puder ser conferido, a entrega informa que está pendente de verificação.
 
@@ -134,3 +143,4 @@ Autoria: Juliano Negreiros. Uso e distribuição sujeitos à autorização do ti
 - **0.14.0:** atos em sistemas judiciais: a IA nunca dá ciência, cumpre intimação, protocola, junta documento ou se habilita, nem com pedido do usuário; consultar e baixar continuam permitidos.
 - **0.15.0:** regras gerais de petição: endereçamento à instituição ou ao órgão, sem "Excelentíssimo"; fórmula de abertura fixa; espaços entre os blocos pelos estilos; referência aos autos só pela numeração do sistema, nunca pela página do PDF.
 - **0.16.0:** porta de entrada: chamado sem pedido definido, o plugin mostra a linha "Criada por @trilhacriminal" e um menu de sete trabalhos, sugere o próximo passo quando o caso tem diretrizes e encaminha para a habilidade certa; pedido claro continua indo direto ao trabalho.
+- **0.17.0:** nova habilidade Vídeo, que tira imagens de uma gravação no próprio computador do usuário e descreve o que aparece, com o minuto de cada cena; o item 7 do menu passa a ser áudio e vídeo.

@@ -74,7 +74,7 @@ Antes de concluir por contradição:
 
 Para mídia, registre arquivo, locutor confirmado ou incerto, trecho efetivamente conferido e minutagem verificada. Não confunda duração da gravação com duração analisada. Anote falhas de áudio, cortes e trechos inaudíveis relevantes.
 
-Transcrição automática é instrumento de localização e trabalho. Confira na mídia acessível as passagens decisivas, especialmente negativas, nomes, números, sobreposição de vozes e atribuição de falas. Se houver apenas transcrição, informe esse limite e preserve a necessidade de conferência; não simule escuta integral.
+Transcrição automática é instrumento de localização e trabalho. Confira na mídia acessível as passagens decisivas, especialmente negativas, nomes, números, sobreposição de vozes e atribuição de falas. Se houver apenas transcrição, informe esse limite e preserve a necessidade de conferência; não simule escuta integral. A imagem do vídeo tem roteiro próprio em Trilha Criminal Vídeo, quando disponível: ela descreve quadros com minutagem, não identifica pessoas, e o que não aparece nos quadros não prova que não ocorreu.
 
 Não deduza mentira, intenção ou estado mental de pausas, expressão ou tom de voz isolados. Registre dados observáveis relevantes e a limitação da interpretação.
 

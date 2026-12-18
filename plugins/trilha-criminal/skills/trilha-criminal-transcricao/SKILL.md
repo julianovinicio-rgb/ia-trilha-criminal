@@ -12,6 +12,7 @@ Transforme a gravação em texto com minutagem, para o advogado ler, localizar t
 - **Sigilo.** A mídia não sai do computador. A internet é usada só na primeira vez, para baixar o programa e o modelo. Não envie a mídia a serviço de transcrição na nuvem, pago ou gratuito, sem autorização específica do usuário para aquele arquivo.
 - **Sem identificação de falante.** O programa não sabe quem fala. Não atribua fala a juiz, promotor, defensor ou depoente no arquivo da transcrição.
 - **Sem literalidade presumida.** Transcrição automática erra nomes, números, negações e trechos com ruído ou vozes sobrepostas, e pode criar frases em silêncio. Aspas em peça exigem conferência do trecho na mídia, na minutagem indicada.
+- **Só a fala.** Esta habilidade não vê a imagem do vídeo. Para saber o que aparece em certo minuto, use a Trilha Criminal Vídeo, quando disponível.
 - **O pedido define o trabalho.** Transcrever não autoriza estudo do caso, resumo, peça ou preparação de audiência. Ofereça o passo seguinte e aguarde.
 - **Originais preservados.** Não edite, converta no lugar, renomeie nem mova a mídia recebida.
 

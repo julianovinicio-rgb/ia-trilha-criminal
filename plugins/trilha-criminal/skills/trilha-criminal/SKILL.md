@@ -1,13 +1,13 @@
 ---
 name: trilha-criminal
-description: "Porta de entrada da IA Trilha Criminal. Use quando o usuário chamar a Trilha Criminal ou o plugin pelo nome sem dizer o que quer, cumprimentar, perguntar o que o plugin faz ou por onde começar, ou enviar documentos de um caso sem nenhum pedido. Apresenta o menu de trabalhos, sugere o próximo passo quando o caso já tem arquivos de continuidade e encaminha para a habilidade certa. Não use quando o pedido já indicar o trabalho (estudo de caso, flagrante, peça, audiência, apelação, habeas corpus, recurso, cálculo ou transcrição): nesse caso entra direto a habilidade correspondente, sem menu e sem saudação."
+description: "Porta de entrada da IA Trilha Criminal. Use quando o usuário chamar a Trilha Criminal ou o plugin pelo nome sem dizer o que quer, cumprimentar, perguntar o que o plugin faz ou por onde começar, ou enviar documentos de um caso sem nenhum pedido. Apresenta o menu de trabalhos, sugere o próximo passo quando o caso já tem arquivos de continuidade e encaminha para a habilidade certa. Não use quando o pedido já indicar o trabalho (estudo de caso, flagrante, peça, audiência, apelação, habeas corpus, recurso, cálculo, transcrição ou vídeo): nesse caso entra direto a habilidade correspondente, sem menu e sem saudação."
 ---
 
 # Trilha Criminal (porta de entrada)
 
 ## Para que serve
 
-Recebe quem chama a Trilha Criminal sem pedido definido, mostra o que o plugin faz e encaminha para a habilidade certa. Esta habilidade não estuda autos, não redige, não calcula e não transcreve: quem faz o trabalho é a habilidade escolhida, pelas regras dela.
+Recebe quem chama a Trilha Criminal sem pedido definido, mostra o que o plugin faz e encaminha para a habilidade certa. Esta habilidade não estuda autos, não redige, não calcula, não transcreve e não vê vídeo: quem faz o trabalho é a habilidade escolhida, pelas regras dela.
 
 ## Quando mostrar o menu
 
@@ -45,7 +45,7 @@ Use este texto, sem acrescentar parágrafos antes dele:
 >
 > **6. Calcular** prescrição, prazo, pena ou progressão.
 >
-> **7. Transcrever uma gravação.**
+> **7. Áudio e vídeo:** transcrever uma gravação ou ver o que aparece no vídeo.
 >
 > Diga o número ou descreva com as suas palavras. Para começar, envie os documentos e diga quem é o cliente.
 
@@ -65,12 +65,12 @@ Aceite número ou linguagem natural. Não obrigue o usuário a responder pelo me
 | 4. Preparar audiência, plenário ou sustentação oral | Trilha Criminal Preparação de Audiência. Sustentação oral: a habilidade do recurso ou da ação (Recurso de Apelação, Habeas Corpus ou Recursos nos Tribunais Superiores) |
 | 5. Recorrer | Trilha Criminal Recurso de Apelação contra sentença. Trilha Criminal Recursos nos Tribunais Superiores para recurso especial, extraordinário, agravos, embargos e reclamação |
 | 6. Calcular | Trilha Criminal Cálculos Penais |
-| 7. Transcrever uma gravação | Trilha Criminal Transcrição |
+| 7. Áudio e vídeo | Trilha Criminal Transcrição para passar a fala para texto. Trilha Criminal Vídeo para ver e descrever o que aparece na imagem. Pedido dos dois: uma de cada vez, começando pela Transcrição |
 
 Feita a escolha:
 
 1. Confirme em uma linha o caminho escolhido.
-2. Se a opção tiver mais de um destino e a resposta não bastar para decidir, faça uma única pergunta curta. Exemplo na opção 2: "A prisão em flagrante foi agora ou a preventiva já estava decretada?".
+2. Se a opção tiver mais de um destino e a resposta não bastar para decidir, faça uma única pergunta curta. Na opção 7: "Você quer a fala em texto ou quer saber o que aparece na imagem?". Exemplo na opção 2: "A prisão em flagrante foi agora ou a preventiva já estava decretada?".
 3. Peça só o que falta para começar, de uma vez: em regra, os documentos e o nome do cliente. Nas opções 3 e 5, pergunte também se o usuário quer o plano ou a minuta, se ele não disse.
 4. Carregue a habilidade correspondente e siga as instruções dela. A partir daí valem as regras dela, inclusive o núcleo comum. Não repita o menu.
 
@@ -85,7 +85,7 @@ Havendo diretrizes, troque o menu genérico por uma abertura voltada ao caso:
 1. A linha de título e a linha de crédito, como na abertura.
 2. Duas ou três linhas com o cliente, a fase e a situação, citando a data de "Atualizado em". Diga "conforme as diretrizes de dd/mm/aaaa", sem afirmar que esse é o estado atual do processo.
 3. Até três sugestões de próximo passo, tiradas de "Próximos passos e prazos" e de "Propostas em aberto", cada uma com a habilidade que a executa. Prazo registrado vem primeiro, com a data como está no arquivo, sem recalcular e sem presumir intimação.
-4. Uma linha final: "Ou diga outro caminho: estudar, cliente preso, peça, audiência, recurso, cálculo ou transcrição."
+4. Uma linha final: "Ou diga outro caminho: estudar, cliente preso, peça, audiência, recurso, cálculo, transcrição ou vídeo."
 
 Regras dessa abertura:
 
@@ -99,5 +99,5 @@ Regras dessa abertura:
 - **Crédito só na abertura.** A linha "Criada por @trilhacriminal" aparece no menu e em nenhum outro lugar: nunca em peça, relatório, nota ao advogado, arquivo de fontes ou Word. Não a apresente como trava contra cópia. As condições de uso estão no arquivo de licença do plugin.
 - **Nenhum ato em sistema judicial.** A IA não dá ciência, não cumpre intimação, não protocola, não junta documento e não se habilita, nem a pedido. Consultar e baixar continuam permitidos, pelas regras de cada habilidade.
 - **Sigilo.** Autos, mídias e dados do cliente não vão para serviço externo sem autorização específica.
-- **Escolher não é autorizar tudo.** A opção do menu define o trabalho pedido. Estudo não gera peça, peça não gera protocolo, transcrição não gera estudo.
+- **Escolher não é autorizar tudo.** A opção do menu define o trabalho pedido. Estudo não gera peça, peça não gera protocolo, transcrição e descrição de vídeo não geram estudo.
 - **Linguagem.** Português brasileiro, direto, sem travessão e sem floreio. A abertura é curta: não acrescente apresentação, frase de efeito ou lista de qualidades do plugin.
